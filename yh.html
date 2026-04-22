@@ -2,130 +2,103 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WagWan</title>
+  <title>Dashboard</title>
 
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-  <!-- CSS -->
   <link rel="stylesheet" href="otilo.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
-  <div class="layout">
 
-    <!-- SIDEBAR -->
-    <aside class="sidebar">
-      <ul>
-        <li>
-          <a href="https://www.roblox.com" target="_blank">
-            <i class="fa-solid fa-gamepad"></i> Roblox
-          </a>
-        </li>
+<div class="layout">
 
-        <li>
-          <a href="https://www.google.com" target="_blank">
-            <i class="fa-brands fa-google"></i> Google
-          </a>
-        </li>
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <ul>
 
-        <li>
-          <a href="https://www.gmetrix.net" target="_blank">
-            <i class="fa-solid fa-chart-line"></i> Gmetrix
-          </a>
-        </li>
-        
-        <li>
-          <a href="https://www.github.com" target="_blank">
-            <i class="fa-solid fa-github"></i> GitHub
-          </a>
-        </li>
-        
-        <li>
-          <a href="https://www.poki.com" target="_blank">
-            <i class="fa-solid fa-poki"></i> Poki
-          </a>
-        </li>
-        
-        <li>
-          <a href="https://www.Amazon.com" target="_blank">
-            <i class="fa-solid fa-chart-line"></i> Amazon
-          </a>
-        </li>
-        
-        <li>
-          <a href="https://www.Jumia.com" target="_blank">
-            <i class="fa-solid fa-jumia"></i> Jumia
-          </a>
-        </li>
-      </ul>
-    </aside>
+      <li>
+        <a href="https://www.roblox.com" target="_blank">
+          <i class="fa-solid fa-gamepad"></i> Roblox
+        </a>
+      </li>
 
-    <!-- TOP BAR -->
-    <header class="topbar">
-      <h1>Welcome to Your Homepage</h1>
+      <li>
+        <a href="https://www.google.com" target="_blank">
+          <i class="fa-brands fa-google"></i> Google
+        </a>
+      </li>
 
-      <nav class="top-nav">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#manufacturing">Manufacturing Date</a>
-      </nav>
+      <li>
+        <a href="https://www.gmetrix.net" target="_blank">
+          <i class="fa-solid fa-chart-line"></i> Gmetrix
+        </a>
+      </li>
 
-      <div class="profile">👤</div>
-    </header>
+      <li>
+        <a href="https://www.github.com" target="_blank">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+      </li>
 
-    <!-- CONTENT -->
-    <main class="content">
+    </ul>
+  </aside>
 
-      <!-- HOME -->
-      <section id="home">
-        <h2>Home</h2>
-        <p>
-          Welcome to this website — a clean, modern dashboard-style layout built to feel smooth, fast, and simple to navigate.
-          It is designed like a mini web hub where you can access different platforms and information easily from one place.
-        </p>
-      </section>
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <h1>Welcome to Your Homepage</h1>
 
-      <!-- ABOUT -->
-      <section id="about">
-        <h2>About This Website</h2>
-        <p>
-          This is not just a normal website — it is a carefully structured, modern UI dashboard built with HTML and CSS grid systems.
-          The design focuses on simplicity, smooth navigation, and an app-like experience.
-        </p>
+    <nav class="top-nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#manufacturing">Build Info</a>
+    </nav>
 
-        <p>
-          The site combines sidebar navigation, top navigation, smooth scrolling, and icon-based design to create a professional feel.
-          It looks and behaves like a lightweight web application interface.
-        </p>
+    <!-- LOGOUT -->
+    <a href="index.html" class="logout">Logout</a>
+  </header>
 
-        <p>
-          Overall, this is a clean, efficient, and visually organized project that feels like a real-world dashboard system.
-        </p>
-      </section>
+  <!-- CONTENT -->
+  <main class="content">
 
-      <!-- MANUFACTURING -->
-      <section id="manufacturing">
-        <h2>Manufacturing Details</h2>
+    <section id="home">
+      <h2>Home</h2>
+      <p>
+        Welcome to your dashboard — a clean and modern web interface where you can access different platforms easily.
+      </p>
+    </section>
 
-        <p>
-          This website was built using HTML5 and CSS3 with a focus on layout structuring and UI design principles.
-        </p>
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        This website is a modern dashboard-style UI built using HTML, CSS Grid, Flexbox, and Font Awesome icons.
+        It is designed to feel like a real application interface.
+      </p>
 
-        <p>
-          <strong>Creation Date:</strong> April 22, 2026<br>
-          <strong>Environment:</strong> Local development (browser-based testing)<br>
-          <strong>Technologies:</strong> HTML, CSS, Font Awesome Icons
-        </p>
+      <p>
+        It combines sidebar navigation, smooth scrolling, and structured layout design to create a clean user experience.
+      </p>
+    </section>
 
-        <p>
-          The project uses CSS Grid for structure and Flexbox for alignment, creating a responsive dashboard layout.
-     </p>
-      </section>
+    <section id="manufacturing">
+      <h2>Manufacturing Details</h2>
 
-    </main>
+      <p>
+        <strong>Created:</strong> April 22, 2026<br>
+        <strong>Tools:</strong> HTML, CSS, Font Awesome<br>
+        <strong>Type:</strong> Front-end dashboard project
+      </p>
 
-  </div>
+      <p>
+        Built using CSS Grid for layout structure and Flexbox for alignment.
+        Designed as a practice project for modern UI development.
+      </p>
+    </section>
+
+  </main>
+
+</div>
+
 </body>
 </html>

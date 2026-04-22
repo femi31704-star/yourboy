@@ -1,0 +1,27 @@
+body{
+    background: black;
+}
+.box{
+    background: white;
+     padding: 25px;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  width: 260px;
+}
+.Login{
+    justify-items: center;
+    align-items: center;
+}
+.box input {
+  padding: 10px;
+  border-radius: 300px;
+  border: 1px solid #ccc;
+}
+.box button{
+    background: red;
+    border-radius: 19px;
+}
